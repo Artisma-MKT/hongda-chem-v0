@@ -1,0 +1,8 @@
+.claude/
+CLAUDE.md
+skills/
+node_modules/
+_assets_original/
+.playwright-mcp/
+*.jpeg
+!assets/*.jpg
